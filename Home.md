@@ -1,0 +1,1 @@
+Welcome to the DisplayBoards wiki! This wiki attempts to document the project's inner workings.
