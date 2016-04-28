@@ -4,7 +4,7 @@ working SSL RPi image. That said, it's good to know these steps and the
 scripts needed for them!
 
 # Running the Super Script
-`install_all.sh` runs all of the below tasks/scripts for you so that you
+[`install_all.sh`](../blob/master/install_all.sh) runs all of the below tasks/scripts for you so that you
 don't have to do them manually.
 
 Simply run:
@@ -15,12 +15,12 @@ Simply run:
 ## Overview
 These steps are usually followed in this order:
 
- 1. Configuration Installation
- 2. Image Patching
- 3. Boot Splash Installation
- 4. Composite Display Configuration (OPTIONAL)
- 5. Composite Display 16:9 Ratio Configuration (OPTIONAL)
- 6. Custom Scripts (Video copying, etc.)
+ 1. [Configuration Installation](#configuration-installation)
+ 2. [Image Patching](#image-patching)
+ 3. [Boot Splash Installation](#boot-splash-installation)
+ 4. [Composite Display Configuration (OPTIONAL)](#composite-display-configuration-optional)
+ 5. [Composite Display 16:9 Ratio Configuration (OPTIONAL)](#composite-display-169-ratio-configuration-optional)
+ 6. [Custom Scripts (Video copying, etc.)](#custom-scripts-video-copying-etc)
 
 ## Configuration Installation
 Via `install_config_archive.sh DATA_DIR`, this installs the configuration
@@ -41,8 +41,8 @@ To install the configuration archive manually:
         ./install_config_archive.sh /path/to/mounted/data/partition 
 
 ## Image Patching
-Using `patch_image.sh`, this patches the system image. The patch
-consists of:
+Using [`patch_image.sh`](../blob/master/patch_image.sh), this patches
+the system image. The patch consists of:
 
  * Replacing the default Kodi splash screen with the SSL branding
  * Removing the OpenELEC systemd version service (so no version terminal
@@ -62,8 +62,8 @@ To patch your image manually:
  5. Copy the new `SYSTEM` image back to your mini system partition.
 
 ## Boot Splash Installation
-Via `install_oemsplash.sh SYS_DIR`, this installs the boot splash images
-into your mini system partition.
+Via [`install_oemsplash.sh SYS_DIR`](../blob/master/install_oemsplash.sh),
+this installs the boot splash images into your mini system partition.
 
 This essentially installs `SSL.png` and `oemsplash.png` into the root of
 the mini system partition. `oemsplash.png` is used by OpenELEC for the
@@ -78,8 +78,9 @@ To install the boot splash manually:
         ./install_oemsplash.sh /path/to/mounted/mini/system/partition
 
 ## Composite Display Configuration (OPTIONAL)
-Via `install_display_config_rpi1.sh SYS_DIR`, this installs the composite
-display configuration into your mini system partition.
+Via [`install_display_config_rpi1.sh SYS_DIR`](../blob/master/install_display_config_rpi1.sh),
+this installs the composite display configuration into your mini
+system partition.
 
 Specifically, it adds the `sdtv_mode=0` (NTSC mode) to the `config.txt`
 on the boot partition. This ensures that it will work on North America
@@ -96,8 +97,9 @@ To install the composite display configuration manually:
         ./install_display_config_rpi1.sh /path/to/mounted/mini/system/partition
     
 ## Composite Display 16:9 Ratio Configuration (OPTIONAL)
-Via `install_display_config_rpi1_ratio169.sh SYS_DIR`, this installs the composite
-display configuration into your mini system partition.
+Via [`install_display_config_rpi1_ratio169.sh SYS_DIR`](../blob/master/install_display_config_rpi1_ratio169.sh),
+this installs the composite display configuration into your mini system
+partition.
 
 Specifically, it adds the `sdtv_aspect=3` (16:9 ratio) to the `config.txt`
 on the boot partition. This forces the composite mode to render in that
@@ -114,10 +116,10 @@ To install the composite display 16:9 ratio configuration manually:
     installer (above).
 
 ## Custom Scripts (Video copying, etc.) (OPTIONAL)
-When running `install_all.sh`, it will automatically unmount both
-partitions before it exits. Before it does that, it will run
-`post_install.sh SYS_DIR DATA_DIR`, which will run any custom scripts
-defined.
+When running [`install_all.sh`](../blob/master/install_all.sh), it
+will automatically unmount both partitions before it exits. Before it
+does that, it will run [`post_install.sh SYS_DIR DATA_DIR`](../blob/master/post_install.sh),
+which will run any custom scripts defined.
 
 ### Customization
 By default, this script is empty (except for the bootstrap).
