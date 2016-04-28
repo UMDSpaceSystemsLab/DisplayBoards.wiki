@@ -3,6 +3,14 @@
 working SSL RPi image. That said, it's good to know these steps and the
 scripts needed for them!
 
+# Running the Super Script
+`install_all.sh` runs all of the below tasks/scripts for you so that you
+don't have to do them manually.
+
+Simply run:
+
+    ./install_all.sh /path/to/mounted/mini/system/partition /path/to/mounted/data/partition
+
 # Steps
 ## Overview
 These steps are usually followed in this order:
