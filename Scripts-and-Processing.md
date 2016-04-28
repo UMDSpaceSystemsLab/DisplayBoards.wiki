@@ -1,10 +1,10 @@
 # Introduction
-`install_all.sh` attempts to hide the individual steps needed to build a
+[`install_all.sh`](../blob/master/install_all.sh) attempts to hide the individual steps needed to build a
 working SSL RPi image. That said, it's good to know these steps and the
 scripts needed for them!
 
 # Running the Super Script
-[`install_all.sh`](../blob/master/install_all.sh) runs all of the below tasks/scripts for you so that you
+`install_all.sh` runs all of the below tasks/scripts for you so that you
 don't have to do them manually.
 
 Simply run:
