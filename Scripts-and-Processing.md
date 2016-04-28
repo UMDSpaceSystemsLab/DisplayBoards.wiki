@@ -3,7 +3,7 @@
 working SSL RPi image. That said, it's good to know these steps and the
 scripts needed for them!
 
-# Running the Super Script
+# Running the <sup>Super</sup> Script
 `install_all.sh` runs all of the below tasks/scripts for you so that you
 don't have to do them manually.
 
