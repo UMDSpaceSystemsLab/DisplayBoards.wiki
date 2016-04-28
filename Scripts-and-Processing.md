@@ -20,7 +20,8 @@ These steps are usually followed in this order:
  3. [Boot Splash Installation](#boot-splash-installation)
  4. [Composite Display Configuration (OPTIONAL)](#composite-display-configuration-optional)
  5. [Composite Display 16:9 Ratio Configuration (OPTIONAL)](#composite-display-169-ratio-configuration-optional)
- 6. [Custom Scripts (Video copying, etc.)](#custom-scripts-video-copying-etc)
+ 6. [Custom Scripts (Video copying, etc.) (OPTIONAL)](#custom-scripts-video-copying-etc-optional)
+ 7. [Extra Steps (OPTIONAL)](#extra-steps-optional)
 
 ## Configuration Installation
 Via `install_config_archive.sh DATA_DIR`, this installs the configuration
@@ -149,7 +150,7 @@ To run the post installation tasks manually:
     
         ./post_install.sh /path/to/mounted/mini/system/partition /path/to/mounted/data/partition
 
-## Extra Steps
+## Extra Steps (OPTIONAL)
 These are general tasks to do at the end.
 
  1. Unmount both partitions and eject the SD card.
