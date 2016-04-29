@@ -8,7 +8,7 @@ When you first boot up, this is what happens:
 
     a. Raspberry Pi loads GPU firmware.
 
-    b. GPU firmware reads config.txt, sets up necessary settings.
+    b. GPU firmware reads `config.txt`, sets up necessary settings.
 
     c. GPU firmware boots kernel/initrd.
 
@@ -27,3 +27,4 @@ When you first boot up, this is what happens:
        * They may be disabled in `advancedsettings.xml`.
     c. Kodi loads skin configuration and images.
        * Kodi parses and runs the `Startup.xml` skin XML.
+       * If it exists, execute `~/.kodi/userdata/autoexec.py`.
