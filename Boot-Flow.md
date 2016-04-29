@@ -7,7 +7,9 @@ When you first boot up, this is what happens:
  1. Low Level
 
     a. Raspberry Pi loads GPU firmware.
+
     b. GPU firmware reads config.txt, sets up necessary settings.
+
     c. GPU firmware boots kernel/initrd.
 
  2. OpenELEC
