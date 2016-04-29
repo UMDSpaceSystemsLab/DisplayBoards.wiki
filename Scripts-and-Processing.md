@@ -7,6 +7,10 @@ scripts needed for them!
 `install_all.sh` runs all of the below tasks/scripts for you so that you
 don't have to do them manually.
 
+Since it installs the configuration archive, you will also need to have
+`SSL_DISPLAYBOARD_ARC_PASS` set. (See below instructions for installing
+the archive manually for details, or the README.)
+
 Simply run:
 
     ./install_all.sh /path/to/mounted/mini/system/partition /path/to/mounted/data/partition
@@ -37,7 +41,14 @@ archive into your data partition.
 To install the configuration archive manually:
 
  1. Mount the data partition.
- 2. Run:
+ 2. Set up your `SSL_DISPLAYBOARD_ARC_PASS` environment variable to the
+    archive password, e.g.
+    
+        export SSL_DISPLAYBOARD_ARC_PASS="MyPasswordHere"
+    
+    (It may be useful to store the above line in your `.bashrc`, or in a
+    script that you can easily source.)
+ 3. Run:
     
         ./install_config_archive.sh /path/to/mounted/data/partition 
 
